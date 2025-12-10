@@ -1,0 +1,31 @@
+body
+{
+    background-color: rgb(226, 226, 226);
+}
+
+header
+{
+    background-color: red;
+    text-align: center;
+}
+
+header img
+{
+    width: 64px;
+}
+
+.menu a
+{
+    text-decoration: none;
+    color: azure;
+    margin: 5px;
+}
+
+.menu a:hover
+{
+    color: aqua;
+    font-size: 18px;
+}
+
+
+
